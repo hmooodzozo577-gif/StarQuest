@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d62a2acc71757a740b1c9e27a7b69e3d, type: 3}
+  m_Name: PlayerMovementConfig
+  m_EditorClassIdentifier: StarQuest.Runtime::StarQuest.Player.PlayerMovementConfig
+  maxSpeed: 4.2
+  groundAcceleration: 49
+  groundDeceleration: 60
+  airAcceleration: 32
+  airDeceleration: 21
+  jumpImpulse: 12
+  gravityScale: 3
+  fallGravityMultiplier: 1.4
+  jumpCutMultiplier: 0.5
+  maxFallSpeed: 18
+  coyoteTime: 0.1
+  jumpBufferTime: 0.1
+  knockbackVelocity: {x: 5.5, y: 7}
+  knockbackControlLock: 0.25

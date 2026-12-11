@@ -1,0 +1,100 @@
+# Star Quest: The Lost Stars - localization table
+# Columns (TAB separated): key	English	Arabic
+# Use \n for a line break and {0}, {1} for values inserted by the game.
+# Arabic is written in normal logical order; the game shapes and lays it out right-to-left.
+
+game.title	Star Quest	مغامرة النجوم
+game.subtitle	The Lost Stars	النجوم المفقودة
+splash.presents	A game by Mohammed Ziyad	لعبة من إنتاج وتطوير محمد زياد
+
+menu.play	Play	العب
+menu.settings	Settings	الإعدادات
+menu.credits	Credits	فريق العمل
+menu.quit	Quit	خروج
+lang.english	English	English
+lang.arabic	العربية	العربية
+lang.toggle	العربية	English
+
+settings.title	Settings	الإعدادات
+settings.language	Language	اللغة
+settings.music	Music	الموسيقى
+settings.sfx	Sound Effects	المؤثرات الصوتية
+settings.fullscreen	Fullscreen	ملء الشاشة
+
+common.back	Back	رجوع
+common.yes	Yes	نعم
+common.no	No	لا
+common.restart	Restart	إعادة المحاولة
+
+story.continue	Continue	التالي
+story.skip	Skip	تخطي
+story.page1	Long ago, the magical sky of Star Quest was lit by sixteen guardian stars.	منذ زمن بعيد، كانت ست عشرة نجمة حارسة تضيء السماء السحرية.
+story.page2	Then a mysterious dark storm scattered the stars across three magical lands. Without their light, the ancient Celestial Gateway fell silent.	ثم جاءت عاصفة مظلمة غامضة فبعثرت النجوم في ثلاث أراض سحرية. ومن دون نورها، خمدت البوابة السماوية القديمة.
+story.page3	A young explorer sets out to bring the stars home. Collect at least 12 stars, survive the journey and awaken the portal to restore the sky!	تنطلق مستكشفة شابة لإعادة النجوم إلى السماء. اجمع 12 نجمة على الأقل، واجتز الرحلة، وأيقظ البوابة ليعود النور إلى السماء!
+
+hud.score	Score: {0}	النقاط: {0}
+hud.stars	Stars	النجوم
+hud.health	Health	الصحة
+hud.pause	Pause	إيقاف مؤقت
+hud.portal	Portal	البوابة
+hud.starsPortal	Stars for the portal	نجوم البوابة
+
+pause.title	Pause	إيقاف مؤقت
+pause.resume	Resume	متابعة
+pause.restart	Restart Level	إعادة المرحلة
+pause.mainmenu	Main Menu	القائمة الرئيسية
+
+gameover.title	Game Over	انتهت اللعبة
+gameover.hearts	You lost all your hearts!	لقد فقدت كل قلوبك!
+gameover.fell	You fell into a bottomless pit!	لقد سقطت في هاوية بلا قاع!
+gameover.checkpoint	Restart from Checkpoint	إعادة المحاولة من نقطة الحفظ
+gameover.restart	Restart Level	إعادة المرحلة
+gameover.mainmenu	Main Menu	القائمة الرئيسية
+
+victory.title	Victory!	انتصار!
+victory.banner	Level Completed!	اكتملت المرحلة!
+victory.thanks	The lost light returns to the sky!	عاد النور المفقود إلى السماء!
+victory.stars	Stars: {0} / {1}	النجوم: {0} / {1}
+victory.golden	Golden Stars: {0} / {1}	النجوم الذهبية: {0} / {1}
+victory.score	Score: {0}	النقاط: {0}
+victory.best	Best Score: {0}	أفضل نتيجة: {0}
+victory.record	New Record!	رقم قياسي جديد!
+victory.playagain	Play Again	العب مجددًا
+victory.mainmenu	Main Menu	القائمة الرئيسية
+
+message.checkpoint	Checkpoint Reached!	تم الوصول إلى نقطة الحفظ!
+message.portalUnlocked	Portal Unlocked!	تم فتح البوابة!
+message.portalLocked	Collect {0} stars to unlock the portal!	اجمع {0} نجمة لفتح البوابة!
+message.starsRemaining	Stars still needed: {0}	النجوم المتبقية: {0}
+message.respawn	Back at the checkpoint!	عدت إلى نقطة الحفظ!
+
+portal.enter	Press E to enter	اضغط E للدخول
+portal.name	Celestial Gateway	البوابة السماوية
+
+zone.meadows	Starlight Meadows	مروج ضوء النجوم
+zone.caverns	Crystal Caverns	كهوف الكريستال
+zone.gateway	Celestial Gateway	البوابة السماوية
+
+tutorial.move	Use A / D or the Arrow Keys to move	استخدم A / D أو مفاتيح الأسهم للتحرك
+tutorial.stars	Collect stars! You need 12 to open the portal.	اجمع النجوم! تحتاج إلى 12 نجمة لفتح البوابة.
+tutorial.jump	Press Space, W or Up Arrow to jump	اضغط Space أو W أو السهم العلوي للقفز
+tutorial.enemies	Avoid the Shadow Blobs - they hurt!	تجنب الكائنات الظلية، فهي تؤذيك!
+tutorial.gaps	Jump over the gaps - don't fall!	اقفز فوق الحفر ولا تسقط!
+tutorial.spikes	Watch out for spikes!	احذر من الأشواك!
+tutorial.golden	Golden stars are worth 5 points!	النجوم الذهبية تساوي 5 نقاط!
+tutorial.pause	Press Esc to pause	اضغط Esc للإيقاف المؤقت
+tutorial.checkpoint	Touch the star lantern to save your progress	المس فانوس النجوم لحفظ تقدمك
+tutorial.platforms	Ride the moving platforms!	اركب المنصات المتحركة!
+tutorial.portal	Reach the portal with 12 stars and press E	اصل إلى البوابة ومعك 12 نجمة واضغط E
+
+credits.title	Credits	فريق العمل
+credits.team	Produced and developed by	إنتاج وتطوير
+credits.course	Thank you for playing!	شكرًا لك على اللعب!
+credits.supervisor	Supervisor	إشراف
+credits.role	Role: {0}	الدور: {0}
+credits.rolePending	Role: to be completed	الدور: يُستكمل لاحقًا
+credits.assets	Fonts: IBM Plex Sans Arabic & Noto Kufi Arabic (SIL Open Font License)\nArt & audio: procedurally generated placeholder assets	الخطوط: IBM Plex Sans Arabic و Noto Kufi Arabic (رخصة SIL المفتوحة)\nالرسوم والأصوات: أصول مؤقتة مولدة برمجيًا
+
+confirm.quit	Quit the game?	هل تريد الخروج من اللعبة؟
+confirm.restart	Restart the level? Your progress will be lost.	هل تريد إعادة المرحلة؟ سيضيع تقدمك.
+confirm.mainmenu	Return to the main menu? Your progress will be lost.	هل تريد العودة إلى القائمة الرئيسية؟ سيضيع تقدمك.
